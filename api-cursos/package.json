@@ -1,0 +1,16 @@
+{
+  "name": "api-cursos",
+  "version": "1.0.0",
+  "description": "API RESTful de cursos (READ) com Express e SQLite3, em arquitetura em camadas",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "seed": "node scripts/seed.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "sqlite3": "^5.1.7"
+  }
+}
